@@ -1,0 +1,1 @@
+dropped prod at 16:58. nobody restart the pods, whatever's still in their RAM is prod now.
